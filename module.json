@@ -1,7 +1,7 @@
 {
   "id": "foundary-tension-pool",
   "title": "Tension Pool",
-  "description": "Пул Напряжения для Foundry VTT. Каркас модуля в разработке.",
+  "description": "Пул Напряжения для Foundry VTT 14: два режима проверок, публичные броски и общий виджет для мастера и игроков.",
   "version": "0.1.0",
   "authors": [
     {
